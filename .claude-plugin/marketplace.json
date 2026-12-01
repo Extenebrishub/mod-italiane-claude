@@ -1,0 +1,17 @@
+{
+  "name": "mod-italiane",
+  "owner": { "name": "Alessio e Claude Code" },
+  "description": "Mod per Claude Code scritte in italiano",
+  "plugins": [
+    {
+      "name": "riordina-messaggi",
+      "source": { "source": "github", "repo": "Extenebrishub/riordina-messaggi" },
+      "description": "Trattiene i messaggi lunghi e disordinati, fa 2-3 domande su cosa manca e li riscrive in quattro parti: il lavoro, il perché, i paletti, quando è finito."
+    },
+    {
+      "name": "impegno-giusto",
+      "source": { "source": "github", "repo": "Extenebrishub/impegno-giusto" },
+      "description": "Legge ogni messaggio, sceglie il livello di impegno che serve e te lo propone, oppure lo cambia da solo in modalità automatica."
+    }
+  ]
+}
