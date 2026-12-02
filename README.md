@@ -26,6 +26,7 @@ Nell'app desktop: clicca **+** accanto alla casella del messaggio, poi **Plugins
 |---|---|
 | [riordina-messaggi](https://github.com/Extenebrishub/riordina-messaggi) | Quando scrivi o detti un messaggio lungo e disordinato, lo trattiene, ti fa 2-3 domande su cosa manca e lo riscrive in quattro parti chiare: *il lavoro, il perché, i paletti, quando è finito*. |
 | [impegno-giusto](https://github.com/Extenebrishub/impegno-giusto) | Prima che Claude inizi, sceglie il livello di impegno giusto per il messaggio (basso, medio, alto…) e te lo propone, oppure lo cambia da solo. Risparmi sulle cose facili, più attenzione su quelle delicate. |
+| [quadro-comandi](https://github.com/Extenebrishub/quadro-comandi) | Un pannello laterale, aperto con `/quadro`, con gli interruttori per accendere e spegnere le mod di questo catalogo senza disinstallarle. Il cambio vale dal messaggio successivo. |
 
 Ogni mod ha la sua pagina con istruzioni dettagliate.
 

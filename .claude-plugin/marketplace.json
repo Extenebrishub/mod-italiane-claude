@@ -12,6 +12,11 @@
       "name": "impegno-giusto",
       "source": { "source": "github", "repo": "Extenebrishub/impegno-giusto" },
       "description": "Legge ogni messaggio, sceglie il livello di impegno che serve e te lo propone, oppure lo cambia da solo in modalità automatica."
+    },
+    {
+      "name": "quadro-comandi",
+      "source": { "source": "github", "repo": "Extenebrishub/quadro-comandi" },
+      "description": "Un pannello laterale con gli interruttori per accendere e spegnere le mod italiane; apre con /quadro."
     }
   ]
 }
